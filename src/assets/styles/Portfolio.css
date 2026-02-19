@@ -1,0 +1,110 @@
+/* BANNIÈRE */
+.portfolio-hero {
+  height: 250px;
+  background-image: url("/images/banner.jpg");
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 40px;
+}
+
+/* HEADER */
+.portfolio-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.portfolio-header h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.portfolio-header p {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.blue-line {
+  width: 500px;
+  height: 4px;
+  background-color: #007bff;
+  border: none;
+  margin: 0 auto;
+}
+
+/* GRID */
+.portfolio-grid {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* CARTE PROJET */
+.portfolio-card {
+  width: 320px;
+  background-color: #f8f8f8;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s ease;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-5px);
+}
+
+.portfolio-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.portfolio-card h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.portfolio-card p {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* BOUTON */
+.btn-view {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.btn-view:hover {
+  background-color: #0056b3;
+}
+
+/* RECTANGLE TECH */
+.tech-tag {
+  background-color: #e0e0e0;
+  color: #555;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 13px;
+  width: 100%;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .portfolio-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+}
